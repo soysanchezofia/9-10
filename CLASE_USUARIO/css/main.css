@@ -1,0 +1,153 @@
+/* main.css */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+nav {
+  background: #ECE4D2;
+  color: #c21d1d;
+  padding: 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5em;
+}
+
+aside {
+  width: 200px;
+  background: #ECE4D2;
+  color: #c21d1d;
+  position: fixed;
+  height: 100%;
+  padding-top: 20px;
+}
+
+aside .container-svg {
+  display: flex;
+  flex-direction: column;
+}
+
+aside span {
+  margin: 10px 0;
+}
+
+aside a {
+  color: #e29797;
+  text-decoration: none;
+  padding: 10px;
+  display: block;
+}
+
+aside a:hover {
+  background: #dfd1b1;
+}
+
+.section-content {
+  margin-left: 200px;
+  padding: 20px;
+}
+
+h1 {
+  color: #c21d1d;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  padding: 10px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.btn3, .btn4, .btni {
+  padding: 10px 15px;
+  background: #ce6e6e;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn3:hover, .btn4:hover, .btni:hover {
+  background: #ce6e6e;
+}
+
+.table-content {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #e6dbdb;
+  color: rgb(226, 120, 120);
+}
+
+td, th {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #e9caca;
+}
+
+.actualizar, .eliminar {
+  padding: 5px 10px;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.actualizar {
+  background: #9b7f7f;
+}
+
+.eliminar {
+  background: #dc3545;
+}
+
+.actualizar:hover {
+  background: #218838;
+}
+
+.eliminar:hover {
+  background: #925158;
+}
+
+.opciones {
+  text-align: center; /* Center the button */
+  margin-top: 20px; /* Space above the button */
+}
+
+.btni {
+  display: inline-block; /* Make it behave like a button */
+  padding: 10px 20px; /* Space inside the button */
+  background-color: #9b7f7f; /* Button color */
+  color: white; /* Text color */
+  text-decoration: none; /* Remove underline */
+  border-radius: 5px; /* Rounded corners */
+  transition: background-color 0.3s; /* Smooth transition */
+}
+
+.btni:hover {
+  background-color: #86abd3; /* Darker color on hover */
+}
+

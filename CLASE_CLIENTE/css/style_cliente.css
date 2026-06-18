@@ -1,0 +1,177 @@
+*body {
+  font-family: Time New Romans, sans-serif;
+  background-color: #FFF;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+form {
+  background: #ECE4D2;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+div {
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background-color: #D69886;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:hover {
+  background-color: #45a049;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background-color: #f4f4f4;
+}
+tr:hover {
+  background-color: #f1f1f1;
+}
+a {
+  color: #8da0b4;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}    
+
+.section-content {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 2em;
+  color: #333;
+  text-align: center;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 300px;
+  font-size: 1em;
+}
+
+.btn3, .btn4 {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0
+}        
+
+
+/* Estilos de la tabla */
+.table-content {
+overflow-x: auto;
+}
+
+table {
+width: 20%;
+border-collapse: collapse;
+margin-top: 5px;
+}
+
+thead {
+background-color: #ce6e6e;
+color: #5c0a0a;
+}
+
+td {
+padding: 10px;
+border: 1px solid #a56464;
+text-align: left;
+}
+
+tbody tr:nth-child(even) {
+background-color: #be6e6e;
+}
+
+tbody tr:hover {
+background-color: #f7c1c12c;
+}
+
+/* Estilos de botones dentro de la tabla */
+.actualizar, .eliminar {
+padding: 5px 10px;
+border: none;
+border-radius: 4px;
+text-decoration: none;
+color: #00000060;
+}
+
+.actualizar {
+background-color: #9b7f7f;
+}
+
+.eliminar {
+background-color: #dc3545;
+}
+
+/* Estilos para la opción de insertar */
+.opciones {
+text-align: center;
+margin-top: 20px;
+}
+
+.btni {
+padding: 10px 15px;
+background-color: #ff0000;
+color: rgb(26, 24, 24);
+text-decoration: none;
+border-radius: 4px;
+}
+
+.btni:hover {
+background-color: #b30000;
+}
+
+

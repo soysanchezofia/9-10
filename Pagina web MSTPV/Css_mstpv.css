@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa:wght@500&family=Exo+2:wght@800&family=Roboto:wght@400;900&family=Scheherazade+New&family=Work+Sans&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: #FFE1B1;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Manrope", sans-serif;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+.header {
+  padding: 4rem;
+  /* border: 1px solid black; */
+}
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navBar_logo {
+  font-size: 2rem;
+  color: #CF041D ;
+  font-weight: bold;
+}
+
+.header .navBar .navMenu {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 1rem;
+}
+
+.nav_items {
+  padding: 2rem;
+  color: #CF041D;
+  font-size: 1.5rem;
+  padding-right: 3rem;
+}
+
+/*------------------------- Brand ---------------------- */
+.Brand {
+  padding: 4rem;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  /* border: 2px solid red; */
+}
+
+.main_image {
+  /* border: 2px solid gold; */
+  width: 55%;
+  height: auto;
+  transition: 0.3s;
+
+  border: none;
+}
+
+.main_image:hover {
+  transform: scale(1.05);
+}
+
+.main_image #img1 {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  z-index: 0;
+
+  /* border: 2px solid rgb(3, 3, 3); */
+  padding: 1rem;
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  padding-left: 5rem;
+  /* border: 2px solid rgb(255, 0, 157); */
+  height: 21vh;
+  margin-top: 12rem;
+  margin-right: -1.8rem;
+}
+
+.social .social-media {
+  padding-bottom: 2rem;
+  /* background: red; */
+  /* border: 1px solid red; */
+  color: #CF041D;
+}
+
+.flexBox1 {
+  /* border: 2px solid rgb(180, 205, 90); */
+  /* height: 58vh; */
+  width: 45%;
+}
+
+.Brand .flexBox1 .heading {
+  /* border: 2px dotted rgb(0, 132, 255); */
+  margin-top: 2rem;
+}
+
+.Brand .flexBox1 .heading h5 {
+  color: orange;
+  font-size: 2rem;
+  padding-bottom: 1rem;
+}
+
+.Brand .flexBox1 .heading h1 {
+  color: #CF041D;
+  font-size: 5.5rem;
+}
+
+.Brand .flexBox1 .heading p {
+  color: rgb(58, 58, 58);
+  font-size: 1.5rem;
+  padding-top: 2rem;
+  /* padding-right: 2rem; */
+  width: 34vw;
+}
+
+.button {
+    background-color: #FFC058; /* Color de fondo */
+    color:#CF041D; /* Color del texto */
+    padding: 5px 20px; /* Espaciado interno */
+    text-align: center; /* Alineación del texto */
+    text-decoration: none; /* Sin subrayado */
+    display: inline-block; /* Para que se comporte como un bloque */
+    font-size: 6px; /* Tamaño de la fuente */
+    margin: 4px 2px; /* Margen alrededor */
+    transition: background-color 0.3s; /* Transición suave para el color de fondo */
+}
+
+.button:hover {
+    background-color: #FFCD7B ; /* Color de fondo al pasar el ratón */
+}

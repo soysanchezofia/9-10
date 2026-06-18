@@ -1,0 +1,169 @@
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Estilo del nav */
+nav {
+    background: #edecf0;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilo del menú lateral */
+aside {
+    background: #444;
+    color: #fff;
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+    transition: width 0.3s;
+}
+
+/* Opciones del menú */
+aside div {
+    padding: 15px;
+    border-bottom: 1px solid #555;
+}
+
+aside div a {
+    color: #fff;
+    text-decoration: none;
+}
+
+aside div:hover {
+    background: #555;
+}
+
+/* Estilo de la sección de contenido */
+.section-content {
+    margin-left: 270px;
+    padding: 20px;
+}
+
+/* Estilo del título */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Estilo del formulario de búsqueda */
+form {
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    width: calc(100% - 150px);
+}
+
+.btn3, .btn4 {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn3 {
+    background: #007BFF;
+    color: #fff;
+}
+
+.btn3:hover {
+    background: #0056b3;
+}
+
+.btn4 {
+    background: #6c757d;
+    color: #fff;
+}
+
+.btn4:hover {
+    background: #5a6268;
+}
+
+/* Estilo de la tabla */
+.table-content {
+    margin-top: 20px;
+    overflow-x: auto; /* Para permitir el desplazamiento horizontal */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #007BFF;
+    color: #fff;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* Estilo de los botones de acción */
+.actualizar, .eliminar {
+    padding: 5px 10px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.actualizar {
+    background: #28a745; /* Verde */
+}
+
+.eliminar {
+    background: #dc3545; /* Rojo */
+}
+
+.actualizar:hover {
+    background: #218838;
+}
+
+.eliminar:hover {
+    background: #c82333;
+}
+
+/* Estilo de las opciones de inserción */
+.opciones {
+    margin-top: 20px;
+}
+
+.btni {
+    padding: 10px 15px;
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btni:hover {
+    background: #0056b3;
+}
